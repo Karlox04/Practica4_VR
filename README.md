@@ -26,5 +26,5 @@ Recursos utilizados:
 
 
 
-Nota: El resto de recursos estaban ya proporcionados en la practica o se importaron en la Práctica 3.
+Nota: El resto de recursos estaban ya proporcionados en la práctica o se importaron en la Práctica 3.
 
