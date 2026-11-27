@@ -101,3 +101,6 @@ Desktop.ini
 # Simulador portable que usa LanzarConSimulador.bat
 !/meta_xr_simulator_windows_81.0.0.865.254/
 !/meta_xr_simulator_windows_81.0.0.865.254/**
+
+# Bundle prescindible del simulador que falla al extraer el ZIP
+/meta_xr_simulator_windows_81.0.0.865.254/synthetic_env_server~/synth_env_server_Data/StreamingAssets/aa/StandaloneWindows64/c2c0aa65f26a51674ce02f79585b9c1a_unitybuiltinshaders_0f09904bcb93340edf4bdc7059b95abb.bundle
