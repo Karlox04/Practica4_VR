@@ -1,6 +1,26 @@
 Minijuegos implementados.
 
-- Piñata y estatua para romper con el martillo.
-- Señor potato con algunas piezas para colocar.
-- 10 bolos con una bola de bolos.
-- Diana con dardos.
+* Disparo al plato en un quiosco de una feria.
+
+
+
+\-----------------------------------------------------------------------------------------------------------
+
+
+
+Controles:
+
+* Agarrar la pistola => Botón predefino de agarrar en VR
+* Disparar => Gatillo del mando VR
+
+
+
+\-----------------------------------------------------------------------------------------------------------
+
+
+
+Recursos utilizados:
+
+* Quiosco: Autor => Franck Tawema | Fuente => Japanese Market Stall | Licencia => Creative Commons (CC-BY)
+* Plato: Autor => Nichgon | Fuente => Porcelain Charger (Retopologized) | Licencia => Licencia estándar
+
