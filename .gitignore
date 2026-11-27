@@ -82,3 +82,22 @@ Plugins/**/Saved/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Bibliotecas del SDK de Meta XR
+!/Plugins/MetaXR/Source/Thirdparty/**/Lib/**/*.dll
+!/Plugins/MetaXR/Source/Thirdparty/**/Lib/**/*.lib
+!/Plugins/MetaXR/Source/Thirdparty/**/Lib/**/*.so
+
+# Módulos precompilados del editor de Windows
+!/Plugins/MetaXR/Binaries/Win64/
+/Plugins/MetaXR/Binaries/Win64/*
+!/Plugins/MetaXR/Binaries/Win64/UnrealEditor-*.dll
+!/Plugins/MetaXR/Binaries/Win64/UnrealEditor.modules
+
+# Iluminación de los mapas
+!/Content/XRFramework/Levels/L_XRTemplate_BuiltData.uasset
+!/Content/XRFramework/Levels/L_XRTemplate_Lighting_BuiltData.uasset
+
+# Simulador portable que usa LanzarConSimulador.bat
+!/meta_xr_simulator_windows_81.0.0.865.254/
+!/meta_xr_simulator_windows_81.0.0.865.254/**
